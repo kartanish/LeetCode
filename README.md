@@ -14,6 +14,7 @@
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/hirakoisdead/Leet-code/tree/master/0070-climbing-stairs) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/hirakoisdead/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0509-fibonacci-number](https://github.com/hirakoisdead/Leet-code/tree/master/0509-fibonacci-number) |
 ## Recursion
 |  |
@@ -29,6 +30,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/hirakoisdead/LeetCode/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/hirakoisdead/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/hirakoisdead/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/hirakoisdead/LeetCode/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/hirakoisdead/LeetCode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/hirakoisdead/Leet-code/tree/master/0217-contains-duplicate) |
@@ -89,7 +91,7 @@
 | [0383-ransom-note](https://github.com/hirakoisdead/LeetCode/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/hirakoisdead/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 | [2351-first-letter-to-appear-twice](https://github.com/hirakoisdead/LeetCode/tree/master/2351-first-letter-to-appear-twice) |
-## Boyer–Moore Majority Vote Algorithm
+## BoyerâMoore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/hirakoisdead/LeetCode/tree/master/0169-majority-element) |
